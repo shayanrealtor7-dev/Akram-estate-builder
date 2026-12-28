@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Akram Estate & Builders — Real Estate and Property Consultancy in Lahore.">
+<title>Akram Estate & Builders | Lahore</title>
+
+<style>
+:root {
+ --forest:#172b22;
+ --green:#294638;
+ --gold:#b28a45;
+ --cream:#f6f4ee;
+ --ink:#202821;
+ --muted:#737b74;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{width:min(1160px,88%);margin:auto}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e9e6dc}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:65px;height:65px;object-fit:contain}
+.brand strong{font-family:Georgia,serif;font-size:17px}
+.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:2px;margin-top:5px}
+.links{display:flex;gap:27px;font-size:13px;color:#4c554e}
+.links a:hover{color:var(--gold)}
+.nav-cta,.button{
+ display:inline-flex;align-items:center;justify-content:center;
+ background:var(--green);color:#fff;padding:14px 20px;
+ font-size:12px;letter-spacing:.6px;text-transform:uppercase;
+ border:1px solid var(--green);transition:.2s
+}
+.nav-cta:hover,.button:hover{background:var(--gold);border-color:var(--gold)}
+
+.hero{
+ min-height:630px;display:flex;align-items:center;color:#fff;
+ background:linear-gradient(90deg,rgba(13,31,23,.94),rgba(13,31,23,.48)),
+ url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover
+}
+.hero-inner{padding:100px 0;max-width:720px}
+.eyebrow{color:#d4b477;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:bold}
+h1{font:clamp(43px,6.5vw,76px)/1.06 Georgia,serif;margin:22px 0}
+.hero p{max-width:570px;color:#e3e8e3;line-height:1.9;font-size:16px;margin-bottom:30px}
+.button.light{background:transparent;border-color:#d5bd91;color:#fff;margin-left:10px}
+
+section{padding:94px 0}
+.section-top{margin-bottom:42px}
+.section-top .eyebrow{color:var(--gold)}
+h2{font:clamp(32px,4vw,47px)/1.13 Georgia,serif;margin:13px 0}
+.lead{color:var(--muted);line-height:1.85;max-width:650px;font-size:15px}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-photo{height:470px;position:relative}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-photo:after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--gold);z-index:-1}
+.about-copy p{color:var(--muted);line-height:1.95;margin:18px 0}
+
+.services{background:#ecebe3}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{background:#fff;padding:30px 27px;min-height:205px;border-top:3px solid var(--gold)}
+.service .no{font:27px Georgia,serif;color:var(--gold)}
+.service h3{font:22px Georgia,serif;margin:20px 0 12px}
+.service p{font-size:13px;color:var(--muted);line-height:1.8}
+
+.work-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:18px}
+.work{position:relative;min-height:310px;overflow:hidden;background:#ddd}
+.work:first-child{grid-row:span 2}
+.work img{width:100%;height:100%;min-height:310px;object-fit:cover;transition:transform .6s}
+.work:hover img{transform:scale(1.05)}
+.work-caption{position:absolute;bottom:0;left:0;right:0;padding:42px 20px 20px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.work-caption small{color:#e0c58e;text-transform:uppercase;letter-spacing:2px;font-size:10px}
+.work-caption h3{font:23px Georgia,serif;margin-top:7px}
+.note{font-size:11px;color:var(--muted);margin-top:18px}
+
+.statement{background:var(--forest);color:#fff;text-align:center}
+.statement .lead{color:#d0d9d2;margin:0 auto}
+.statement h2{max-width:800px;margin:15px auto 20px}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact-details{background:#fff;padding:34px}
+.detail{padding:17px 0;border-bottom:1px solid #e9e6dc}
+.detail:last-child{border:0}
+.detail small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:1.5px;font-size:10px;margin-bottom:8px}
+.detail p,.detail a{font-size:14px;line-height:1.7;color:#59635b}
+.map-card{min-height:330px;background:#e6e4dc;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.map-card p{color:#606b62;line-height:1.8;max-width:300px}
+
+footer{background:#12231b;color:#fff;padding:32px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand img{width:52px;height:52px;object-fit:contain;background:#fff}
+.footer-brand strong{font:17px Georgia,serif}
+footer p{font-size:12px;color:#bdc8bf}
+.social{color:#a48652}
+
+@media(max-width:850px){
+ .links{display:none}
+ .about{gap:35px}
+ .work-grid{grid-template-columns:1fr 1fr}
+ .work:first-child{grid-row:auto;grid-column:span 2}
+ .contact{gap:22px}
+}
+@media(max-width:600px){
+ .wrap{width:88%}
+ .nav{height:72px}
+ .brand img{width:54px;height:54px}
+ .brand strong{font-size:14px}
+ .nav-cta{padding:11px 12px;font-size:10px}
+ .hero{min-height:570px}
+ .hero-inner{padding:80px 0}
+ .button.light{margin:12px 0 0}
+ .about,.contact{grid-template-columns:1fr}
+ .about-photo{height:310px;margin-right:12px;margin-bottom:12px}
+ .service-grid,.work-grid{grid-template-columns:1fr}
+ .work:first-child{grid-column:auto}
+ .work,.work img{min-height:270px}
+ section{padding:68px 0}
+ .footer-inner{align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home">
+   <img src="logo.png" alt="Akram Estate and Builders logo">
+   <span>
+    <strong>AKRAM ESTATE</strong>
+    <small>& BUILDERS</small>
+   </span>
+  </a>
+
+  <nav class="links">
+   <a href="#home">Home</a>
+   <a href="#about">About</a>
+   <a href="#services">Expertise</a>
+   <a href="#work">Portfolio</a>
+   <a href="#contact">Contact</a>
+  </nav>
+
+  <a class="nav-cta" href="#contact">Get in touch</a>
+ </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <div class="wrap">
+  <div class="hero-inner">
+   <div class="eyebrow">Real Estate · Property · Construction</div>
+   <h1>Building relationships. Shaping spaces.</h1>
+   <p>Akram Estate & Builders brings property knowledge and a considered approach to real estate, building and investment opportunities in Lahore.</p>
+   <a class="button" href="#work">Explore our portfolio</a>
+   <a class="button light" href="#contact">Contact the team</a>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap about">
+  <div class="about-photo">
+   <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Contemporary residential interior">
+  </div>
+
+  <div class="about-copy">
+   <div class="eyebrow">About the company</div>
+   <h2>A thoughtful approach to property.</h2>
+   <p>Akram Estate & Builders is a Lahore-based real estate and building company. We aim to make property conversations clear, professional and focused on each client's requirements.</p>
+   <p>From exploring real estate opportunities to discussing building and development needs, our focus is on dependable communication and long-term relationships.</p>
+   <a class="button" href="#contact">Connect with us</a>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="section-top">
+   <div class="eyebrow">Our expertise</div>
+   <h2>What we do</h2>
+   <p class="lead">Property and building services presented with a focus on clarity, care and professionalism.</p>
+  </div>
+
+  <div class="service-grid">
+   <article class="service">
+    <div class="no">01</div>
+    <h3>Real Estate</h3>
+    <p>Guidance and support for residential and commercial property matters.</p>
+   </article>
+
+   <article class="service">
+    <div class="no">02</div>
+    <h3>Property Consultancy</h3>
+    <p>Helping clients explore options and understand property opportunities.</p>
+   </article>
+
+   <article class="service">
+    <div class="no">03</div>
+    <h3>Building & Development</h3>
+    <p>Building and development-related services shaped around project needs.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="wrap">
+  <div class="section-top">
+   <div class="eyebrow">Selected portfolio</div>
+   <h2>Spaces and possibilities</h2>
+   <p class="lead">A visual introduction to the types of property and built environments connected with our work.</p>
+  </div>
+
+  <div class="work-grid">
+   <article class="work">
+    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1100&q=85" alt="Residential architecture">
+    <div class="work-caption"><small>Residential</small><h3>Homes & Living Spaces</h3></div>
+   </article>
+
+   <article class="work">
+    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85" alt="Commercial building">
+    <div class="work-caption"><small>Commercial</small><h3>Business Properties</h3></div>
+   </article>
+
+   <article class="work">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern interior">
+    <div class="work-caption"><small>Interiors</small><h3>Modern Spaces</h3></div>
+   </article>
+  </div>
+
+  <p class="note">Portfolio photographs are illustrative stock images. Replace them with the company's own project photographs before publishing as completed work.</p>
+ </div>
+</section>
+
+<section class="statement">
+ <div class="wrap">
+  <div class="eyebrow">Akram Estate & Builders</div>
+  <h2>Property decisions begin with the right conversation.</h2>
+  <p class="lead">Tell us what you're looking for and connect with our team in Johar Town, Lahore.</p>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="section-top">
+   <div class="eyebrow">Get in touch</div>
+   <h2>Visit or contact us</h2>
+   <p class="lead">For company enquiries, property discussions and business information.</p>
+  </div>
+
+  <div class="contact">
+   <div class="contact-details">
+    <div class="detail">
+     <small>Office address</small>
+     <p>Office # 4, 1st Floor, Tarig Center, H-3 Block, Near Expo Center, Johar Town, Lahore.</p>
+    </div>
+
+    <div class="detail">
+     <small>Email</small>
+     <a href="mailto:waqarahmad7511@gmail.com">waqarahmad7511@gmail.com</a>
+    </div>
+
+    <div class="detail">
+     <small>Facebook</small>
+     <a class="social" href="https://www.facebook.com/share/1A3gHT8Bh2/?mibextid=wwXIfr" target="_blank" rel="noopener">Visit us on Facebook ↗</a>
+    </div>
+   </div>
+
+   <div class="map-card">
+    <p><strong>Find our office</strong><br>
+    Tarig Center, H-3 Block<br>
+    Near Expo Center, Johar Town, Lahore</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap footer-inner">
+  <div class="footer-brand">
+   <img src="logo.png" alt="Company logo">
+   <strong>Akram Estate & Builders</strong>
+  </div>
+  <p>© 2026 Akram Estate & Builders. All rights reserved.</p>
+ </div>
+</footer>
+
+</body>
+</html>
